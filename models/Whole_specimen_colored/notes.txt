@@ -1,0 +1,62 @@
+
+
+2026-10-11 14:03:18.742156: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  SSE4.1 SSE4.2 AVX AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Epoch 1/5
+105/105 [==============================] - 58s 534ms/step - loss: 2.0036 - accuracy: 0.3568 - val_loss: 1.6164 - val_accuracy: 0.4091
+Epoch 2/5
+105/105 [==============================] - 59s 557ms/step - loss: 1.2924 - accuracy: 0.5555 - val_loss: 0.9032 - val_accuracy: 0.7201
+Epoch 3/5
+105/105 [==============================] - 54s 509ms/step - loss: 1.0216 - accuracy: 0.6545 - val_loss: 0.9880 - val_accuracy: 0.6411
+Epoch 4/5
+105/105 [==============================] - 53s 500ms/step - loss: 0.9066 - accuracy: 0.6945 - val_loss: 0.8403 - val_accuracy: 0.7033
+Epoch 5/5
+105/105 [==============================] - 53s 501ms/step - loss: 0.7820 - accuracy: 0.7261 - val_loss: 0.6396 - val_accuracy: 0.7871
+
+
+
+
+Epoch 1/20
+105/105 [==============================] - 338s 3s/step - loss: 0.6740 - accuracy: 0.7757 - val_loss: 0.4055 - val_accuracy: 0.8756
+Epoch 2/20
+105/105 [==============================] - 322s 3s/step - loss: 0.2919 - accuracy: 0.9051 - val_loss: 0.1775 - val_accuracy: 0.9522
+Epoch 3/20
+105/105 [==============================] - 324s 3s/step - loss: 0.1996 - accuracy: 0.9385 - val_loss: 0.1392 - val_accuracy: 0.9474
+Epoch 4/20
+105/105 [==============================] - 332s 3s/step - loss: 0.1633 - accuracy: 0.9427 - val_loss: 0.1384 - val_accuracy: 0.9593
+Epoch 5/20
+105/105 [==============================] - 342s 3s/step - loss: 0.1370 - accuracy: 0.9564 - val_loss: 0.0984 - val_accuracy: 0.9689
+Epoch 6/20
+105/105 [==============================] - 345s 3s/step - loss: 0.1088 - accuracy: 0.9648 - val_loss: 0.0925 - val_accuracy: 0.9713
+Epoch 7/20
+105/105 [==============================] - 345s 3s/step - loss: 0.0873 - accuracy: 0.9714 - val_loss: 0.0972 - val_accuracy: 0.9641
+Epoch 8/20
+105/105 [==============================] - 346s 3s/step - loss: 0.0680 - accuracy: 0.9773 - val_loss: 0.0814 - val_accuracy: 0.9689
+Epoch 9/20
+105/105 [==============================] - 347s 3s/step - loss: 0.0857 - accuracy: 0.9672 - val_loss: 0.1089 - val_accuracy: 0.9641
+Epoch 10/20
+105/105 [==============================] - 343s 3s/step - loss: 0.0810 - accuracy: 0.9708 - val_loss: 0.0729 - val_accuracy: 0.9689
+Epoch 11/20
+105/105 [==============================] - 346s 3s/step - loss: 0.0618 - accuracy: 0.9821 - val_loss: 0.0629 - val_accuracy: 0.9785
+Epoch 12/20
+105/105 [==============================] - 347s 3s/step - loss: 0.0485 - accuracy: 0.9845 - val_loss: 0.0694 - val_accuracy: 0.9713
+Epoch 13/20
+105/105 [==============================] - 353s 3s/step - loss: 0.0552 - accuracy: 0.9803 - val_loss: 0.0668 - val_accuracy: 0.9761
+Epoch 14/20
+105/105 [==============================] - 348s 3s/step - loss: 0.0467 - accuracy: 0.9839 - val_loss: 0.0689 - val_accuracy: 0.9785
+Epoch 15/20
+105/105 [==============================] - 354s 3s/step - loss: 0.0533 - accuracy: 0.9845 - val_loss: 0.0929 - val_accuracy: 0.9737
+Epoch 16/20
+105/105 [==============================] - 354s 3s/step - loss: 0.0307 - accuracy: 0.9905 - val_loss: 0.1137 - val_accuracy: 0.9665
+Epoch 17/20
+105/105 [==============================] - 361s 3s/step - loss: 0.0389 - accuracy: 0.9875 - val_loss: 0.0693 - val_accuracy: 0.9785
+Epoch 18/20
+105/105 [==============================] - 497s 5s/step - loss: 0.0399 - accuracy: 0.9869 - val_loss: 0.0736 - val_accuracy: 0.9785
+Epoch 19/20
+105/105 [==============================] - 382s 4s/step - loss: 0.0433 - accuracy: 0.9845 - val_loss: 0.0748 - val_accuracy: 0.9737
+Epoch 20/20
+105/105 [==============================] - 421s 4s/step - loss: 0.0323 - accuracy: 0.9922 - val_loss: 0.0685 - val_accuracy: 0.9785
+
+
+
+
